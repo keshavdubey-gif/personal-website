@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS6.302 SSD Monsoon 2025</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="newssd.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-fixed">
+        <div class="nav-container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="#home">CS6.302 SSD</a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-desktop">
+                    <a href="#about">About</a>
+                    <a href="#lecture">Lecture/Lab/Office Hours</a>
+                    <a href="#cpolicy">Course Policy</a>
+                    <a href="#schedule">Lectures</a>
+                    <a href="#lab">Lab</a>
+                    <a href="#activity">Exams</a>
+                    <a href="#staff">Staff</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="nav-mobile-btn">
+                    <button id="mobile-menu-toggle">
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="nav-mobile hidden">
+                <a href="#about">About</a>
+                <a href="#lecture">Lecture/Lab/Office Hours</a>
+                <a href="#cpolicy">Course Policy</a>
+                <a href="#schedule">Lectures</a>
+                <a href="#lab">Lab</a>
+                <a href="#activity">Exams</a>
+                <a href="#staff">Staff</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <header id="home" class="header">
+                <h1>CS6.302 - Software System Development</h1>
+                <h2>Software Engineering Research Center, IIIT Hyderabad</h2>
+                <h3>Monsoon 2025</h3>
+            </header>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <h2>About</h2>
+                        <div class="content-text">
+                            <p>
+                                Software System Development is a graduate-level course that equips students with a comprehensive understanding of the principles, tools, and practices involved in designing and building modern software systems. Emphasizing a systems-oriented perspective, the course explores foundational and contemporary topics including Operating Systems, Computer Networks, Software Engineering methodologies, and Database Systems (both relational and NoSQL).
+                            </p>
+                            <p>
+                                Students will gain practical experience with industry-relevant tools and technologies such as Bash scripting, SQL, NoSQL databases, HTML, CSS, JavaScript, front-end frameworks, RESTful APIs, Python, and Flask. The course focuses on building scalable, maintainable, and secure software systems while fostering an appreciation for system integration, version control, development workflows, and deployment strategies.
+                            </p>
+                            <p>
+                                Designed for students with a fundamental background in programming, this course bridges theory and practice, preparing them to contribute effectively to complex software development projects in both research and industry settings.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lecture Info Section -->
+            <section id="lecture" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <h2>Lecture/Lab Hours</h2>
+                        <div class="content-text">
+                            <p>
+                                The lectures will be in-person and will be conducted by the Instructor. The lab sessions will be in-person and will be conducted by the Teaching Assistants. The lecture material (slides, lectures notes, Suppl Material) can be accessed from this website. The lecture and lab hours are mentioned below:
+                            </p>
+                            
+                            <div class="lecture-hours">
+                                <div class="lecture-item">
+                                    <span class="badge">🏛️ Lecture</span>
+                                    <span>8:30 AM to 9:55 AM - Tuesdays and Fridays - Lecture Hall: H-205 - 29 Classes</span>
+                                </div>
+                                
+                                <div class="lecture-item">
+                                    <span class="badge">💻 Lab/Tutorial</span>
+                                    <span>2:00 PM to 3:00 PM @ SH1 & 2:00 PM to 5:00 PM - Friday - Lecture Hall: SH1 - 14 Sessions</span>
+                                </div>
+                            </div>
+
+                            <div class="office-hours">
+                                <h3>Office Hours</h3>
+                                <p>
+                                    There are no specific instructor office hours. Instructor is available to meet all the students for 15 minutes before every class to address any queries or concerns. You can also directly write to instructor at saianirudh.karre[at]iiit.ac.in to get your queries addressed. TA office hours can be found <a href="#staff">here</a>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Course Policy Section -->
+            <section id="cpolicy" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <h2>Course Policy</h2>
+                            <a href="#home" class="top-link">go to top</a>
+                        </div>
+
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="teaching">
+                                    Teaching and Learning Methodology
+                                </button>
+                                <div id="teaching" class="accordion-content">
+                                    <p>This course is designed in such a manner to help learners get the essence of principles behind good software system development. Learners will be taught concepts by making them work on real-life problems. This will promote deeper engagement, deeper understanding and resembles the true career situation. Overall Course Notes can be found <a href="https://tinted-rumba-8c6.notion.site/CS6-302-Software-System-Development-670da706e9514d7f9d5b1bcf3c6a1005" target="_blank" rel="noopener noreferrer">here</a>.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="honesty">
+                                    Academic Honesty
+                                </button>
+                                <div id="honesty" class="accordion-content">
+                                    <p>If A helps B in a Task X → B doesn't get opportunity to do task X, B doesn't learn the skill to do task X, B gets spoilt-dependent-unfit for jobs requiring skills of task X, You may think it is okay to do it only once and not repeat it, But when a task is done once it gets wired into the brain as being "okay" and unless there is a strong reason it will repeat. If you want to help, help to learn!</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="plagiarism">
+                                    Zero Tolerance on Plagiarism
+                                </button>
+                                <div id="plagiarism" class="accordion-content">
+                                    <p>This course requires student to submit assignments, participate in in-class activities, give mid and final exams, work with groups on projects and so on. Any forms of cheating or plagiarism will result in a score of "0" for projects, assignments or exams. Egregious cases will result in a grade of "F" for the course.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="attendance">
+                                    Absentee Policy
+                                </button>
+                                <div id="attendance" class="accordion-content">
+                                    <p>You are expected to attend and participate in all lectures and lab sessions (graded or ungraded). However, if any quiz/activity is held during the lecture session that you are absent, you will be given a '0' for the same. There will be NO make up classes/quizzes/activities. These rules are not meant to be demeaning or penalizing. They are stated to establish a clear understanding of the course expectations for student participation and demeanor in the classroom. These rules are meant to help/motivate students to learn.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="misc">
+                                    Miscellaneous Instructions
+                                </button>
+                                <div id="misc" class="accordion-content">
+                                    <p>Given the subject is based on building software systems, ensure you have a laptop with decent configuration. Please make every effort to participate in the in-class discussions, interact with the instructor during class, interact with the TAs during the labs. You are expected to attend the class with your personal machine.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="ai">
+                                    Use of AI Tools
+                                </button>
+                                <div id="ai" class="accordion-content">
+                                    <p>Students are free to use different AI tools like ChatGPT, Co-pilot, etc. for the course assignments/activities. However, please do mention what tools and how they have been used in the submission report. Please note that these tools can mislead or provide wrong solutions. Its important to know the concept before using the tools. Tools are at the end-of-the day enablers. Today it will be ChatGPT tomorrow it will be something else but the concepts needs to be clear to leverage the different tools. Bottomline, feel free to use different tools but use them wisely!</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="deadlines">
+                                    Submission Deadlines
+                                </button>
+                                <div id="deadlines" class="accordion-content">
+                                    <p>Considering this course has more than 100+ enrolled students, there will be NO extensions! for any graded task. It is your responsibility to submit an assignment or a lab activity on a prescribed deadline. Please do not wait until last minute to submit your submission. We will not entertain last minute huddle issues due to moodle. The instructors and TAs shall provide considerable amount of time for all your assignments and lab activities with a grace time for submission. Please ensure that you follow the respective submission guidelines while you submit for assignments and lab activities. If you couldn't submit any graded task due to health issues/attending a game/attending a conference/personal issue - please work with academic office for exemption.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="grading-policy">
+                                    Grading Policy
+                                </button>
+                                <div id="grading-policy" class="accordion-content">
+                                    <p>Once a grade for certain course deliverable (labs, assignments, quiz, exam, etc.) is released, the students may request a re-evaluation (with appropriate reasons) of the grade up to a week after the grade has been posted. After that, the student may not discuss prior grades with the instructor (even if the instructors or TAs are at fault). There will be no makeup activity/lab under any circumstances unless prior permission is granted from Academic Office. Late submissions will not be entertained unless there is a genuine health reason. Appropriate medical documentation will be needed in such cases - please work with academic office for exemption.</p>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="grading-distribution">
+                                    Grading Distribution
+                                </button>
+                                <div id="grading-distribution" class="accordion-content">
+                                    <p>The course instructor reserves the right to make minor modifications to the above distribution based on the progress of the courses. Below is the overall grade distribution.</p>
+                                    <div class="table-container">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>Deliverables</th>
+                                                    <th>Weightage</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Assignment (4)</td>
+                                                    <td>15%</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Lab Activities (14)</td>
+                                                    <td>15%</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Practice and Class Activity (5)</td>
+                                                    <td>10%</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>QUIZ (2)</td>
+                                                    <td>10%</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>MID (1)</td>
+                                                    <td>10%</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Final Exam (Team Project)</td>
+                                                    <td>40%</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <button class="accordion-trigger" data-target="rubric">
+                                    Evaluation Rubric
+                                </button>
+                                <div id="rubric" class="accordion-content">
+                                    <p>All evaluations as part of this course follow below evaluation rubric. TAs will follow below guidelines for evaluating assignments and lab activities for this course.</p>
+                                    <div class="table-container">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>Rubric</th>
+                                                    <th>Input(15%)</th>
+                                                    <th>Logic(60%)</th>
+                                                    <th>Output(15%)</th>
+                                                    <th>Submission(10%)</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Exceptional (100%)</td>
+                                                    <td>All inputs are working as per the requirements</td>
+                                                    <td>Logic is accurate and as per the requirements defined in the question</td>
+                                                    <td>All outputs are returned as per the requirements</td>
+                                                    <td>Script submissions are correct and as per requirements</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Acceptable (70%)</td>
+                                                    <td>Inputs are partially working as per the requirements</td>
+                                                    <td>Logic is almost correct and as per the requirements defined in the question</td>
+                                                    <td>Outputs are partially returned as per the requirements</td>
+                                                    <td>Script submissions is partially correct and as per requirements</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Beginning (30%)</td>
+                                                    <td>At least one input is working as per the requirements</td>
+                                                    <td>Logic is partially correct and as per the requirements defined in the question</td>
+                                                    <td>At least one output is returned as per the requirement</td>
+                                                    <td>Atleast one part of the script submission is correct and as per requirements</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>No Response (0%)</td>
+                                                    <td>None of the inputs are working as per the requirements</td>
+                                                    <td>Logic is incorrect and not as per the requirements defined in the question</td>
+                                                    <td>None of the outputs are returned as per the requirements</td>
+                                                    <td>Script submissions is incorrect and not as per requirements</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lecture Schedule Section -->
+            <section id="schedule" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <h2>Lecture Schedule & Content</h2>
+                            <a href="#home" class="top-link">go to top</a>
+                        </div>
+
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>S.No</th>
+                                        <th>Schedule</th>
+                                        <th>Lecture Content</th>
+                                        <th>Material</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="completed">
+                                        <td>1</td>
+                                        <td>01-Aug-25 (Friday)</td>
+                                        <td>Course Intro - Software Systems</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/SSD_Monsoon2025.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/Software-System-2456a6248bf68034bc14cfc44dc93062" target="_blank">[Notes]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>2</td>
+                                        <td>05-Aug-25 (Tuesday)</td>
+                                        <td>Relational Data</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/data.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/Structured-Databases-2456a6248bf6805f83e1cbf0a58761ec" target="_blank">[Notes]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>3</td>
+                                        <td>08-Aug-25 (Friday)</td>
+                                        <td>Unstructured Data - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/NoSQLClass.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/Unstructured-Databases-24b6a6248bf680679b36e76c33d301c4" target="_blank">[Notes]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed cancelled">
+                                        <td>4</td>
+                                        <td>12-Aug-25 (Tuesday)</td>
+                                        <td>
+                                            <div class="cancelled-content">
+                                                <span class="badge cancelled-badge">Cancelled</span>
+                                                <span>Unstructured Data - Session 2 [Cancelled - Rain ⛈️]</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://tinted-rumba-8c6.notion.site/Unstructured-Databases-24b6a6248bf680679b36e76c33d301c4" target="_blank">[Notes]</a>
+                                                <a href="https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/ISS_Spring_2025/mongo.txt" target="_blank">[Scripts]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>5</td>
+                                        <td>19-Aug-25 (Tuesday)</td>
+                                        <td>Unstructured Data - Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://tinted-rumba-8c6.notion.site/Worked-out-Examples-2546a6248bf68073a460cbfc52825dfd" target="_blank">[Practice]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/Some-Concepts-2546a6248bf6806fafd0d8260507fc03" target="_blank">[Notes]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>6</td>
+                                        <td>22-Aug-25 (Friday)</td>
+                                        <td>Web - HTML</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Web.pdf" target="_blank">[Web-Slides]</a>
+                                                <a href="https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/HTML.pdf" target="_blank">[HTML-Slides]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/Web-Technology-2566a6248bf6800488d0c13a992502e4" target="_blank">[Notes]</a>
+                                                <a href="https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/refs/heads/main/Course/SSD_Monsoon2025/html_super_demo_single_file_html.html" target="_blank">[Scripts]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>7</td>
+                                        <td>26-Aug-25 (Tuesday)</td>
+                                        <td>Web - CSS</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://tinted-rumba-8c6.notion.site/CSS-2566a6248bf680dc8299c320f04a5141" target="_blank">[Notes]</a>
+                                                <a href="https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/refs/heads/main/Course/SSD_Monsoon2025/css_super_demo_single_file_html.html" target="_blank">[Scripts]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>8</td>
+                                        <td>29-Aug-25 (Friday)</td>
+                                        <td>JavaScript - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://github.com/sai11101989/sai11101989.github.io/tree/main/Course/SSD_Monsoon2025/JS1" target="_blank">[Scripts]</a>
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/ISS_Spring_2025/6_Class6_JavaScript.pdf" target="_blank">[Slides]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>9</td>
+                                        <td>02-Sep-25 (Tuesday)</td>
+                                        <td>JavaScript Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://github.com/sai11101989/sai11101989.github.io/tree/main/Course/SSD_Monsoon2025/JS2" target="_blank">[Scripts]</a>
+                                                <a href="https://tinted-rumba-8c6.notion.site/JavaScript-2606a6248bf680138283f6419bd87777" target="_blank">[Notes]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed cancelled">
+                                        <td>10</td>
+                                        <td>04-Sep-25 (Thursday)</td>
+                                        <td>
+                                            <div class="cancelled-content">
+                                                <span class="badge cancelled-badge">Cancelled</span>
+                                                <span>JavaScript Session 3 [Cancelled - Instructor Sick 🤒]</span>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Scripts]</span>
+                                                <span class="disabled-link">[Notes]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>11</td>
+                                        <td>9-Sep-25 (Tuesday)</td>
+                                        <td>JavaScript Session 3</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>12</td>
+                                        <td>12-Sep-25 (Friday)</td>
+                                        <td>React JS</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>13</td>
+                                        <td>26-Sep-25 (Friday)</td>
+                                        <td>System Design - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>14</td>
+                                        <td>26-Sep-25 (Friday) @ 3PM-5PM</td>
+                                        <td>System Design - Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>15</td>
+                                        <td>30-Sep-25 (Tuesday)</td>
+                                        <td>SHELL - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>16</td>
+                                        <td>03-Oct-25 (Friday)</td>
+                                        <td>SHELL - Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>17</td>
+                                        <td>07-Oct-25 (Tuesday)</td>
+                                        <td>Python - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>18</td>
+                                        <td>10-Oct-25 (Friday)</td>
+                                        <td>Python - Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>19</td>
+                                        <td>14-Oct-25 (Tuesday)</td>
+                                        <td>Python - Session 3</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>20</td>
+                                        <td>17-Oct-25 (Friday)</td>
+                                        <td>Python - Session 4</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>21</td>
+                                        <td>24-Oct-25 (Friday)</td>
+                                        <td>Python - Session 5</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>22</td>
+                                        <td>28-Oct-25 (Tuesday)</td>
+                                        <td>Python - Session 6</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>23</td>
+                                        <td>31-Oct-25 (Friday)</td>
+                                        <td>Python - Session 7</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>24</td>
+                                        <td>07-Nov-25 (Friday)</td>
+                                        <td>Python - Session 8</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>25</td>
+                                        <td>11-Nov-25 (Tuesday)</td>
+                                        <td>Python - Session 9</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>26</td>
+                                        <td>14-Nov-25 (Friday)</td>
+                                        <td>Python - Session 10</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>27</td>
+                                        <td>18-Nov-25 (Tuesday)</td>
+                                        <td>Retrospection</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Notes]</span>
+                                                <span class="disabled-link">[Slides]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lab Schedule Section -->
+            <section id="lab" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <h2>Lab Schedule & Content</h2>
+                            <a href="#home" class="top-link">go to top</a>
+                        </div>
+
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Lab No.</th>
+                                        <th>Schedule</th>
+                                        <th>Topic</th>
+                                        <th>Notes</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="completed">
+                                        <td>01</td>
+                                        <td>7-Aug-2025 (Friday)</td>
+                                        <td>Git Session</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/SSD%20Tutorial%20%20-%20GIT.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/SSD_GIT_LAB.pdf" target="_blank">[Activity]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>02</td>
+                                        <td>14-Aug-2025 (Thursday) @ 2PM-3PM</td>
+                                        <td>SQL Session</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/Lab-2.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/Activity%20-%20Lab%202.pdf" target="_blank">[Activity]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>03</td>
+                                        <td>21-Aug-2025 (Thursday) @ 2PM-3PM</td>
+                                        <td>NoSQL Session</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/NoSQL%20Lab3.pdf" target="_blank">[Slides]</a>
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/Activity_lab3.pdf" target="_blank">[Activity]</a>
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Labs/Lab01/NoSQL_Illustration.pdf" target="_blank">[Example]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>04</td>
+                                        <td>28-Aug-2025 (Thursday) @ 2PM-3PM</td>
+                                        <td>DOM</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://github.com/sai11101989/sai11101989.github.io/tree/main/Course/SSD_Monsoon2025/DOM" target="_blank">[Slides & Activity]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>05</td>
+                                        <td>04-Sept-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>JS Session</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://github.com/sai11101989/sai11101989.github.io/tree/main/Course/SSD_Monsoon2025/JSLab" target="_blank">[Slides & Activity]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>06</td>
+                                        <td>12-Sept-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>REST APIs</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>07</td>
+                                        <td>16-Sept-2025 (Friday) @ 8:30AM-9:55AM (H205)</td>
+                                        <td>MERN App - Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>08</td>
+                                        <td>20-Sept-2025 (Saturday) @ 2PM-5PM</td>
+                                        <td>MERN App - Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>09</td>
+                                        <td>3-Oct-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>MERN App - Session 3</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>10</td>
+                                        <td>9-Oct-2025 (Thursday) @ 2PM-3PM</td>
+                                        <td>SHELL Session</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>11</td>
+                                        <td>10-Oct-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>Python Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>12</td>
+                                        <td>17-Oct-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>Python Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>13</td>
+                                        <td>24-Oct-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>Python Session 3</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>14</td>
+                                        <td>7-Nov-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>FASTAPI-Session 1</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>15</td>
+                                        <td>14-Nov-2025 (Friday) @ 2PM-5PM</td>
+                                        <td>FASTAPI-Session 2</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Slides]</span>
+                                                <span class="disabled-link">[Activity]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Exam Schedule Section -->
+            <section id="activity" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <h2>Exams</h2>
+                            <a href="#home" class="top-link">go to top</a>
+                        </div>
+
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>S.No</th>
+                                        <th>Exam Type</th>
+                                        <th>Announcement</th>
+                                        <th>Submission Due</th>
+                                        <th>Material</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="completed">
+                                        <td>1</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge assignment-badge">Assignment</span>
+                                                <span>Assignment - SQL, NoSQL</span>
+                                            </div>
+                                        </td>
+                                        <td>15-Aug-2025</td>
+                                        <td>5-Sept-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/sai11101989/sai11101989.github.io/main/Course/SSD_Monsoon2025/Assignment_1.pdf" target="_blank">[Paper]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge assignment-badge">Assignment</span>
+                                                <span>Assignment - Web</span>
+                                            </div>
+                                        </td>
+                                        <td>6-Sept-2025</td>
+                                        <td>27-Sept-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://docs.google.com/viewer?url=https://github.com/sai11101989/sai11101989.github.io/blob/main/Course/SSD_Monsoon2025/Assignment_2%20(1).pdf" target="_blank">[Paper]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge assignment-badge">Assignment</span>
+                                                <span>Assignment - SHELL</span>
+                                            </div>
+                                        </td>
+                                        <td>28-Sept-2025</td>
+                                        <td>19-Oct-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge assignment-badge">Assignment</span>
+                                                <span>Assignment - Python</span>
+                                            </div>
+                                        </td>
+                                        <td>20-Oct-2025</td>
+                                        <td>10-Nov-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>5</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge practice-badge">Practice</span>
+                                                <span>SQL Practice</span>
+                                            </div>
+                                        </td>
+                                        <td>5-Aug-2025</td>
+                                        <td>10-Aug-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://tinted-rumba-8c6.notion.site/Worked-out-Examples-2456a6248bf6800fa6cfc3e688a58ddd" target="_blank">[Paper]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>6</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge practice-badge">Practice</span>
+                                                <span>HTML & CSS Practice</span>
+                                            </div>
+                                        </td>
+                                        <td>15-Aug-2025</td>
+                                        <td>21-Aug-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>7</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge quiz-badge">Quiz</span>
+                                                <span>QUIZ 1</span>
+                                            </div>
+                                        </td>
+                                        <td>29-Aug-2025 2:30 PM</td>
+                                        <td>29-Aug-2025 3:30 PM</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>8</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge quiz-badge">Quiz</span>
+                                                <span>QUIZ 2</span>
+                                            </div>
+                                        </td>
+                                        <td>31-Oct-2025 2:30 PM</td>
+                                        <td>31-Oct-2025 3:30 PM</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>9</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge exam-badge">Exam</span>
+                                                <span>MID Exam</span>
+                                            </div>
+                                        </td>
+                                        <td>TBA</td>
+                                        <td>TBA</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>10</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge project-badge">Project</span>
+                                                <span>Final Project</span>
+                                            </div>
+                                        </td>
+                                        <td>1-Sept-2025</td>
+                                        <td>2-Dec-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="completed">
+                                        <td>11</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge activity-badge">Activity</span>
+                                                <span>Class Activity - Profile Page</span>
+                                            </div>
+                                        </td>
+                                        <td>26-Aug-2025</td>
+                                        <td>26-Aug-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <a href="https://forms.office.com/r/6kpKVY0eqP" target="_blank">[Submission]</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>12</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge activity-badge">Activity</span>
+                                                <span>Class Activity - JavaScript</span>
+                                            </div>
+                                        </td>
+                                        <td>9-Sept-2025</td>
+                                        <td>9-Sept-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>13</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge activity-badge">Activity</span>
+                                                <span>Class Activity - SHELL</span>
+                                            </div>
+                                        </td>
+                                        <td>10-Oct-2025</td>
+                                        <td>10-Oct-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>14</td>
+                                        <td>
+                                            <div class="exam-type">
+                                                <span class="badge activity-badge">Activity</span>
+                                                <span>Class Activity - Python</span>
+                                            </div>
+                                        </td>
+                                        <td>14-Nov-2025</td>
+                                        <td>14-Nov-2025</td>
+                                        <td>
+                                            <div class="material-links">
+                                                <span class="disabled-link">[Paper]</span>
+                                                <span class="disabled-link">[Key]</span>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Staff Section -->
+            <section id="staff" class="section">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <h2>Staff</h2>
+                            <a href="#home" class="top-link">go to top</a>
+                        </div>
+
+                        <div class="staff-content">
+                            <div class="staff-group">
+                                <h3>Instructors</h3>
+                                <div class="staff-list">
+                                    <a href="https://sites.google.com/view/abhishek-singh/home" target="_blank" rel="noopener noreferrer">Dr. Abhishek Singh</a>
+                                    <span class="separator">•</span>
+                                    <a href="https://sai11101989.github.io" target="_blank" rel="noopener noreferrer">Dr. Sai Anirudh Karre</a>
+                                </div>
+                            </div>
+
+                            <div class="staff-group">
+                                <h3>Teaching Assistants</h3>
+                                <div class="ta-list">
+                                    <span>Chirag Dhamija</span>
+                                    <span class="separator">•</span>
+                                    <span>Tejas Cavale</span>
+                                    <span class="separator">•</span>
+                                    <span>Divyansh Pandey</span>
+                                    <span class="separator">•</span>
+                                    <span>Aaditya Vardhan Narain</span>
+                                    <span class="separator">•</span>
+                                    <span>Kunal Kamalkishore Bhosikar</span>
+                                    <span class="separator">•</span>
+                                    <span>Chandrasekar S</span>
+                                    <span class="separator">•</span>
+                                    <span>Ashwani Raj</span>
+                                    <span class="separator">•</span>
+                                    <span>Hiya Bhatt</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="footer-content">
+                            <!-- Important Links -->
+                            <div class="footer-links">
+                                <h3>Important Links</h3>
+                                <div class="links-list">
+                                    <a href="https://intranet.iiit.ac.in/offices/static/files/Almanac_M25_Final-Ver2.1.pdf" target="_blank" rel="noopener noreferrer">Monsoon 2025 Almanac</a>
+                                    <span class="separator">|</span>
+                                    <a href="https://intranet.iiit.ac.in/offices/static/files/Lecture%20timetable%20for%20Monsoon_2025_V1.2.pdf" target="_blank" rel="noopener noreferrer">Spring 2025 Lecture Timetable</a>
+                                    <span class="separator">|</span>
+                                    <a href="https://intranet.iiit.ac.in/offices/static/files/Tutorials%26LAB_Schedule_M25-V2.pdf" target="_blank" rel="noopener noreferrer">Spring 2025 Lab Timetable</a>
+                                    <span class="separator">|</span>
+                                    <a href="https://courses.iiit.ac.in/course/view.php?id=5324" target="_blank" rel="noopener noreferrer">Courses Portal</a>
+                                </div>
+                            </div>
+
+                            <!-- Current Time -->
+                            <div class="footer-time">
+                                <a href="#home" class="top-link">go to top</a>
+                                <div class="current-time">
+                                    Current Time: <span id="current-time"></span>
+                                </div>
+                            </div>
+
+                            <!-- Credits -->
+                            <div class="footer-credits">
+                                <div>Course site hosted by github.io</div>
+                                <div>
+                                    Course Policy credits to 
+                                    <a href="https://faculty.iiit.ac.in/~raghu.reddy/Home.html" target="_blank" rel="noopener noreferrer">Dr. Raghu Reddy</a> 
+                                    & 
+                                    <a href="https://karthikvaidhyanathan.com/" target="_blank" rel="noopener noreferrer">Dr. Karthik Vaidhyanathan</a>
+                                </div>
+                                <div>
+                                    <a href="https://serc.iiit.ac.in" target="_blank" rel="noopener noreferrer">Software Engineering Research Center</a>, 
+                                    <a href="https://iiit.ac.in" target="_blank" rel="noopener noreferrer">IIIT Hyderabad</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="newssd.js"></script>
+      <script>
+    // Helper: classify event target type
+    function getEventObject(el) {
+      if (el.tagName === "IMG") return "image";
+      if (el.tagName === "A") return "link";
+      if (el.tagName === "BUTTON") return "button";
+      if (el.tagName === "P" || el.tagName === "SPAN" || el.tagName === "H1" || el.tagName === "H2" || el.tagName === "H3") return "text";
+      if (el.tagName === "TABLE" || el.tagName === "TR" || el.tagName === "TD" || el.tagName === "TH") return "table";
+      if (el.tagName === "SELECT") return "dropdown";
+      return el.tagName.toLowerCase();
+    }
+
+    // Log function
+    function logEvent(type, target) {
+      const timestamp = new Date().toISOString();
+      const eventObj = getEventObject(target);
+      console.log({
+        timestamp,
+        type_of_event: type,
+        event_object: eventObj
+      });
+    }
+
+    // Capture page view on load
+    window.addEventListener("load", () => {
+      logEvent("view", document.body);
+    });
+
+    // Capture clicks on the whole page
+    document.addEventListener("click", (e) => {
+      logEvent("click", e.target);
+    });
+  </script>
+</body>
+</html>
