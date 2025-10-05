@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keshav Dubey | Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body style="font-family: 'SF Pro Display', sans-serif; margin:0; padding:0; line-height:1.5;">
+
+  <!-- Navigation -->
+  <nav role="navigation" aria-label="Main navigation" style="padding:1rem; text-align:center; border-bottom:1px solid #ddd;">
+    <a href="#profile" style="margin:0 1rem; text-decoration:none;">Profile</a>
+    <a href="#about" style="margin:0 1rem; text-decoration:none;">About</a>
+    <a href="#education" style="margin:0 1rem; text-decoration:none;">Education</a>
+  </nav>
+
+  <!-- Profile Section -->
+  <main id="main" role="main" style="padding:1rem; max-width:800px; margin:auto;">
+    <section id="profile" style="text-align:center; margin-top:1.5rem;">
+      <img src="myimg.png" 
+           alt="Profile picture of Keshav Dubey" 
+           style="border-radius:50%; width:120px; height:120px;">
+      <h1 style="margin:1rem 0 0.5rem 0;">Keshav Dubey</h1>
+      <p style="margin:0;">M.Tech @ IIIT Hyderabad ✽ Ex-UXD @ Techolution</p>
+      <p style="margin:0;">Built TEMT at IIMB → India’s first ISO 14083-certified freight emissions tool</p>
+      <p style="margin:0;">Let’s talk UX, AI or Travel</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="margin-top:2rem;">
+      <h2>About Me</h2>
+      <p>I’m Keshav — a product and UX designer turned product manager-in-training at IIIT Hyderabad. I’ve worked across design, tech, and sustainability, from building India’s first ISO 14083-certified freight emissions tool at IIMB to designing AI-driven experiences at Techolution.</p>
+      <p>I like working on problems where design, business, and technology collide — whether that’s scaling a student startup like SNUxplore to 100k+ users, co-creating a GPU marketplace with Swades AI, or publishing design resources that help peers get unstuck.</p>
+      <p>What drives me is simple: building products that people actually want to use — products that feel obvious, useful, and intuitive. If you want to chat about UX, AI, or how to bring ideas from zero → one, I’m always up for a conversation.</p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" style="margin-top:2rem;">
+      <h2>Education</h2>
+      <table border="1" cellpadding="8" cellspacing="0" style="width:100%; border-collapse:collapse; text-align:left;">
+        <thead>
+          <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>M.Tech, Product Management</td>
+            <td>IIIT Hyderabad</td>
+            <td>2024–2026</td>
+          </tr>
+          <tr>
+            <td>B.Tech, Computer Science</td>
+            <td>Shiv Nadar University</td>
+            <td>2017–2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer role="contentinfo" style="padding:1rem; text-align:center; margin-top:2rem; border-top:1px solid #ddd;">
+    <small>&copy; <span id="year">2025</span> Keshav Dubey. All rights reserved.</small>
+  </footer>
+
+  <script>
+    // Helper: classify event target type
+    function getEventObject(el) {
+      if (el.tagName === "IMG") return "image";
+      if (el.tagName === "A") return "link";
+      if (el.tagName === "BUTTON") return "button";
+      if (el.tagName === "P" || el.tagName === "SPAN" || el.tagName === "H1" || el.tagName === "H2" || el.tagName === "H3") return "text";
+      if (el.tagName === "TABLE" || el.tagName === "TR" || el.tagName === "TD" || el.tagName === "TH") return "table";
+      if (el.tagName === "SELECT") return "dropdown";
+      return el.tagName.toLowerCase();
+    }
+
+    // Log function
+    function logEvent(type, target) {
+      const timestamp = new Date().toISOString();
+      const eventObj = getEventObject(target);
+      console.log({
+        timestamp,
+        type_of_event: type,
+        event_object: eventObj
+      });
+    }
+
+    // Capture page view on load
+    window.addEventListener("load", () => {
+      logEvent("view", document.body);
+    });
+
+    // Capture clicks on the whole page
+    document.addEventListener("click", (e) => {
+      logEvent("click", e.target);
+    });
+  </script>
+</body>
+</html>
+</body>
+</html>
